@@ -42,13 +42,13 @@ css = do
         backgroundColor grey
 
 
-greenBox ∷ (DomBuilder t m) ⇒ Text → m ()
+greenBox ∷ (MonadWidget t m) ⇒ Text → m ()
 greenBox = divClass "box green" . text
 
-yellowBox ∷ (DomBuilder t m) ⇒ Text → m ()
+yellowBox ∷ (MonadWidget t m) ⇒ Text → m ()
 yellowBox = divClass "box yellow" . text
 
-greyBox ∷ (DomBuilder t m) ⇒ Text → m ()
+greyBox ∷ (MonadWidget t m) ⇒ Text → m ()
 greyBox = divClass "box grey" . text
 
 main ∷ IO ()
