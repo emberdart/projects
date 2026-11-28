@@ -1,6 +1,6 @@
 cabal-version:   3.14
 name:            ffi
-version:         0.2.0.0
+version:         0.2
 synopsis:        Some FFI demos
 description:     Some FFI demos
 license:         AGPL-3.0-or-later
@@ -161,6 +161,6 @@ executable dlhstoc
 --     , base            ^>=4.22
 --     , ffi-quickcheck
 --     , hspec                 ^>=2.11.15
---     , QuickCheck ^>=2.18
+--     , QuickCheck ^>=2.19
 --   build-tool-depends: hspec-discover:hspec-discover
 --   other-modules:      Queue.ForeignSpec

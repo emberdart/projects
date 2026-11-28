@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               ffijs
-version:            0.2.0.0
+version:            0.2
 synopsis:           ffijs
 description:        ffijs
 bug-reports:        https://github.com/emberdart/projects/issues

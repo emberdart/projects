@@ -28,8 +28,7 @@ mkShell rec {
         libGL.dev
         libGLU.dev
         # krank
-        pcre.dev
-    ];
+            ];
     shellHook = ''
         cabal update >/dev/null
         set -euo pipefail

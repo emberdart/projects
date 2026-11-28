@@ -25,8 +25,7 @@ mkShell rec {
         cabal-install
         # krank
         zlib.dev
-        pcre.dev
-    ];
+            ];
     shellHook = ''
         cabal update >/dev/null
         set -euo pipefail
