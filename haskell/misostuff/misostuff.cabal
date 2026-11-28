@@ -4,7 +4,7 @@ cabal-version:      3.14
 --   For further documentation, see http://haskell.org/cabal/users-guide/
 
 name:               misostuff
-version:            0.2.0.0
+version:            0.2
 
 -- synopsis:
 -- description:
@@ -39,7 +39,7 @@ executable misostuff
   ghcjs-options:      -dedupe
   cpp-options:        -DGHCJS_BROWSER
   build-depends:
-    , aeson       ^>=2.3.0
+    , aeson       ^>=2.3
     , base        ^>=4.22
     , containers  ^>=0.8
     , miso        ^>=1.7.1

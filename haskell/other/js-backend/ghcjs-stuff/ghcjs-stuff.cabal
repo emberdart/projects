@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               ghcjs-stuff
-version:            0.2.0.0
+version:            0.2
 
 -- synopsis:
 -- description:
@@ -40,9 +40,9 @@ executable canvas
   main-is:       canvas.hs
   build-depends:
     , base       ^>=4.22
-    , ghcjs-dom  ^>=0.9.9.2
+    , ghcjs-dom  ^>=0.10
 
--- , jsaddle-warp ^>=0.9.9.2
+-- , jsaddle-warp ^>=0.9.9.7
 
 executable cfe
   import:        shared-properties
@@ -51,10 +51,10 @@ executable cfe
     , base        ^>=4.22
     , blaze-html  ^>=0.9.2
     , bytestring  ^>=0.12.2
-    , ghcjs-dom   ^>=0.9.9.2
+    , ghcjs-dom   ^>=0.10
     , split       ^>=0.2.5
 
--- , jsaddle-warp ^>=0.9.9.2
+-- , jsaddle-warp ^>=0.9.9.7
 executable frp
   import:        shared-properties
   main-is:       frp.hs
@@ -62,10 +62,10 @@ executable frp
     , base        ^>=4.22
     , blaze-html  ^>=0.9.2
     , bytestring  ^>=0.12.2
-    , ghcjs-dom   ^>=0.9.9.2
+    , ghcjs-dom   ^>=0.10
 
 -- , blaze-markup         ^>=0.8.3
--- , jsaddle-warp ^>=0.9.9.2
+-- , jsaddle-warp ^>=0.9.9.7
 -- , reactive-banana
 
 -- xecutable graph
@@ -73,22 +73,22 @@ executable frp
 --  main-is:       graph.hs
 --  build-depends:
 --    , base           ^>=4.22
---    -- , jsaddle ^>=0.9.9.2
---    , ghcjs-dom ^>=0.9.9.2
+--    -- , jsaddle ^>=0.9.10
+--    , ghcjs-dom ^>=0.10
 
 executable helloworld
   import:        shared-properties
   main-is:       HelloMain.hs
   build-depends:
     , base       ^>=4.22
-    , ghcjs-dom  ^>=0.9.9.2
+    , ghcjs-dom  ^>=0.10
 
 executable mine
   import:        shared-properties
   main-is:       mine.hs
   build-depends:
     , base       ^>=4.22
-    , ghcjs-dom  ^>=0.9.9.2
+    , ghcjs-dom  ^>=0.10
 
 executable pure-demo
   import:        shared-properties
@@ -97,7 +97,7 @@ executable pure-demo
     , base        ^>=4.22
     , blaze-html  ^>=0.9.2
     , bytestring  ^>=0.12.2
-    , ghcjs-dom   ^>=0.9.9.2
+    , ghcjs-dom   ^>=0.10
 
 executable unfart
   import:        shared-properties

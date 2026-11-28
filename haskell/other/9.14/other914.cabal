@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               other914
-version:            0.2.0.0
+version:            0.2
 
 -- synopsis:
 -- description:
@@ -274,7 +274,7 @@ executable fieldTrans
   import:        shared-properties-unsafe
   main-is:       fieldTrans.hs
   build-depends:
-    , aeson  ^>=2.2.3
+    , aeson  ^>=2.3
     , base   ^>=4.22
     , mtl    ^>=2.3.1
 
@@ -378,7 +378,7 @@ executable json
 
   main-is:       json.hs
   build-depends:
-    , aeson     ^>=2.2.3
+    , aeson     ^>=2.3
     , aeson-qq  ^>=0.8.4
     , base      ^>=4.22
 
@@ -387,7 +387,7 @@ executable json
 --   main-is:       langparse.hs
 --   build-depends:
 --     , base                 ^>=4.22
---     , language-c ^>=0.10.0
+--     , language-c ^>=0.10
 --     , language-javascript ^>=0.7.1
 
 executable lenses
@@ -401,6 +401,7 @@ executable lenses
     , base        ^>=4.22
     , containers  ^>=0.8
     , lens        ^>=5.3.3
+    -- to avoid conflict with ghc's requirements (todo relib)
     , time        ^>=1.15
 
 -- , time-lens
@@ -417,6 +418,7 @@ executable lens-field
     , base        ^>=4.22
     , containers  ^>=0.8
     , lens        ^>=5.3.3
+    -- to avoid conflict with ghc's requirements (todo relib)
     , time        ^>=1.15
 
 executable linear
@@ -427,7 +429,7 @@ executable linear
     buildable: False
 
   main-is:       linear.hs
-  build-depends: linear-base ^>=0.7
+  build-depends: linear-base ^>=0.8
 
 executable mdns
   import:        shared-properties-unsafe
@@ -496,7 +498,7 @@ executable pizza
 
   main-is:       pizza.hs
   build-depends:
-    , aeson          ^>=2.2.3
+    , aeson          ^>=2.3
     , base           ^>=4.22
     , bytestring     ^>=0.12.2
     , GenericPretty  ^>=1.2.2
@@ -543,7 +545,7 @@ executable random
 --   build-depends:
 --     , base          ^>=4.22
 --     , gloss ^>=1.13.2.2
---     , reflex ^>=0.9.3.3
+--     , reflex ^>=0.10
 --     , reflex-gloss ^>=0.2
 
 -- executable regex
@@ -571,7 +573,7 @@ executable req
 --   main-is:       sdl.hs
 --   build-depends:
 --     , base    ^>=4.22
---     , OpenGL ^>=3.0.3.0
+--     , OpenGL ^>=3.0.3
 --     , sdl2 ^>=2.5.5
 
 -- reflex-sdl2
@@ -629,7 +631,7 @@ executable tagged
   main-is:       tagged.hs
   build-depends:
     , base    ^>=4.22
-    , tagged  ^>=0.8.9
+    , tagged  ^>=0.9
 
 executable tardis
   import:        shared-properties-safe
@@ -770,7 +772,7 @@ test-suite test
     , base        ^>=4.22
     , hspec       ^>=2.11.15
     , other914    ^>=0.2
-    , QuickCheck  ^>=2.18
+    , QuickCheck  ^>=2.19
 
   build-tool-depends: hspec-discover:hspec-discover
   other-modules:

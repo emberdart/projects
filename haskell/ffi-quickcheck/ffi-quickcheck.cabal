@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               ffi-quickcheck
-version:            0.2.0.0
+version:            0.2
 synopsis:           Quickchecking a couple of C libraries
 description:        Quickchecking a couple of C libraries
 license:            AGPL-3.0-or-later
@@ -107,7 +107,7 @@ test-suite test
     , base            ^>=4.22
     , ffi-quickcheck  ^>=0.2
     , hspec           ^>=2.11.15
-    , QuickCheck      ^>=2.18
+    , QuickCheck      ^>=2.19
 
   build-tool-depends: hspec-discover:hspec-discover
   other-modules:      Queue.ForeignSpec

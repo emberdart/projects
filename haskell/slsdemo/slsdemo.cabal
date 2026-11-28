@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               slsdemo
-version:            0.2.0.0
+version:            0.2
 description:
   Please see the README on GitHub at <https://github.com/emberdart/projects#readme>
 
@@ -41,7 +41,7 @@ executable githubpr
   import:        shared-properties
   main-is:       github-pr.hs
   build-depends:
-    , aeson               ^>=2.3.0
+    , aeson               ^>=2.3
     , base                ^>=4.22
     , bytestring          ^>=0.12.2
     , containers          ^>=0.8
@@ -54,7 +54,7 @@ executable emailme
   import:        shared-properties
   main-is:       emailme.hs
   build-depends:
-    , aeson               ^>=2.3.0
+    , aeson               ^>=2.3
     , amazonka-ses        ^>=2
     , base                ^>=4.22
     , bytestring          ^>=0.12.2
@@ -68,7 +68,7 @@ executable html
   main-is:        index.hs
   hs-source-dirs: html
   build-depends:
-    , aeson         ^>=2.3.0
+    , aeson         ^>=2.3
     , base          ^>=4.22
     , blaze-html    ^>=0.9.2
     , blaze-markup  ^>=0.8.3

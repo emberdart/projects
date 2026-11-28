@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               peoplemanager
-version:            0.2.0.0
+version:            0.2
 synopsis:           People Manager Game
 description:        Game to manage people
 

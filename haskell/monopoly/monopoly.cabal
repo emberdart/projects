@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               monopoly
-version:            0.2.0.0
+version:            0.2
 homepage:           https://github.com/emberdart/projects#readme
 license:            AGPL-3.0-only
 author:             Ember Dart
@@ -99,7 +99,7 @@ test-suite monopoly-test
 
   -- , base        ^>=4.22
   -- , monopoly ^>=0.2
-  -- , QuickCheck ^>=2.18
+  -- , QuickCheck ^>=2.19
   -- , hspec-core ^>=2.11.15
   -- , hspec-expectations ^>=0.8.4
   build-tool-depends: hspec-discover:hspec-discover

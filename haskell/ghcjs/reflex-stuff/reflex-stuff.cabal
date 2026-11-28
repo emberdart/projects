@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               reflex-stuff
-version:            0.2.0.0
+version:            0.2
 license:            AGPL-3.0-only
 author:             Ember Dart
 maintainer:         cabal@emberdart.co.uk
@@ -32,7 +32,7 @@ executable adding-machine
   main-is:       adding-machine.hs
   build-depends:
     , base        ^>=4.22
-    , reflex      ^>=0.9.3.3
+    , reflex      ^>=0.10
     , reflex-dom  ^>=0.6.3.3
     , text        ^>=2.1.2
 

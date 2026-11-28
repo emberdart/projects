@@ -3,7 +3,8 @@ benchmarks: True
 tests: True
 -- base for ilist
 -- template-haskell for freer-simple
-allow-newer: aeson, containers, base, ghc-bignum, QuickCheck, template-haskell
+-- don't put time in here because http-api-data needs an earlier one
+allow-newer: aeson, containers, base, ghc-bignum, indexed-traversable-instances, QuickCheck, tagged, template-haskell
 -- doctest -> ghc
 -- allow-older: containers
 -- allow-newer: base, bytestring, template-haskell

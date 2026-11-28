@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               whatcoffee
-version:            0.2.0.0
+version:            0.2
 license:            AGPL-3.0-only
 author:             Ember Dart
 maintainer:         cabal@emberdart.co.uk
@@ -17,11 +17,11 @@ library
   default-language:   GHC2024
   default-extensions: UnicodeSyntax
   build-depends:
-    , aeson              ^>=2.3.0
+    , aeson              ^>=2.3
     , base               ^>=4.22
     , base64-bytestring  ^>=1.2.1
     , bytestring         ^>=0.12.2
-    , jwt                ^>=0.11
+    , jwt                ^>=0.12
     , text               ^>=2.1.2
     , time               ^>=1.16
     , uuid-types         ^>=1.0.6
@@ -47,7 +47,7 @@ executable whatcoffee
   default-language:   GHC2024
   default-extensions: UnicodeSyntax
   build-depends:
-    , aeson              ^>=2.3.0
+    , aeson              ^>=2.3
     , base               ^>=4.22
     , base64-bytestring  ^>=1.2.1
     , bytestring         ^>=0.12.2

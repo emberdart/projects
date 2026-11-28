@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               reflex-headless
-version:            0.2.0.0
+version:            0.2
 license:            AGPL-3.0-only
 author:             Ember Dart
 maintainer:         cabal@emberdart.co.uk
@@ -36,7 +36,7 @@ executable reflex
   main-is:       reflex.hs
   build-depends:
     , base    ^>=4.22
-    , reflex  ^>=0.9.3.3
+    , reflex  ^>=0.10
 
 executable minishop
   import:        shared-properties
@@ -44,4 +44,4 @@ executable minishop
   build-depends:
     , ansi-terminal  ^>=1.1.2
     , base           ^>=4.22
-    , reflex         ^>=0.9.3.3
+    , reflex         ^>=0.10

@@ -1,6 +1,6 @@
 cabal-version:   3.14
 name:            wasm-backend
-version:         0.2.0.0
+version:         0.2
 
 -- synopsis:
 -- description:
@@ -39,7 +39,7 @@ common warnings
 --   build-depends:
 --     , base              ^>=4.22
 --     , template-haskell  >=2.23 && <2.25
---     , ghc-experimental  ^>=9.1202.0
+--     , ghc-experimental  ^>=9.1202
 -- 
 --   -- for ghc 9.10.1
 --   hs-source-dirs:     lib
@@ -57,7 +57,7 @@ executable for-node
   -- other-extensions:
   build-depends:      base ^>=4.22
 
-  -- , aeson       ^>=2.3.0
+  -- , aeson       ^>=2.3
   -- , wasm-backend  ^>=0.2
 
   hs-source-dirs:     src
@@ -72,7 +72,7 @@ executable for-browser
   -- other-extensions:
   build-depends:      base ^>=4.22
 
-  -- , aeson       ^>=2.3.0
+  -- , aeson       ^>=2.3
   -- , wasm-backend  ^>=0.2
 
   hs-source-dirs:     src
