@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               consolefrp
-version:            0.2.0.0
+version:            0.2
 license:            AGPL-3.0-only
 author:             Ember Dart
 maintainer:         cabal@emberdart.co.uk
@@ -14,7 +14,7 @@ executable consolefrp
   build-depends:
     , base        ^>=4.22
     , reflex-vty  ^>=0.6.1
-    , vty         ^>=6.6
+    , vty         ^>=6.7
 
   hs-source-dirs:     src
 
