@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               aoc2021
-version:            0.2.0.0
+version:            0.2
 homepage:           https://github.com/emberdart/projects#readme
 license:            AGPL-3.0-only
 author:             Ember Dart
