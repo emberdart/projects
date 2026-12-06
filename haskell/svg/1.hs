@@ -1,5 +1,5 @@
 #!/usr/bin/env nix-shell
-#! nix-shell -I nixpkgs=https://github.com/NixOS/nixpkgs/archive/master.zip -p "haskell.packages.ghc914.ghcWithPackages(pkgs: with pkgs; [ blaze-svg ])" -i runghc
+#! nix-shell -I nixpkgs=https://github.com/NixOS/nixpkgs/archive/master.zip -p "haskell.packages.ghc9142.ghcWithPackages(pkgs: with pkgs; [ blaze-svg ])" -i runghc
 
 {-# LANGUAGE OverloadedStrings #-}
 

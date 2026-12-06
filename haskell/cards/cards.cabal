@@ -50,7 +50,7 @@ library
   build-depends:
     , ansi-terminal  ^>=1.1.2
     , base           ^>=4.22
-    , containers     ^>=0.8
+    , containers     ^>=0.8.1
     , MonadRandom    ^>=0.6.1
     , random         ^>=1.3.1
 
@@ -143,7 +143,7 @@ executable cards
   build-depends:
     , base            ^>=4.22
     , cards           ^>=0.2
-    , containers      ^>=0.8
+    , containers      ^>=0.8.1
     , MonadRandom     ^>=0.6.1
     , random-shuffle  ^>=0.0.4
     , utility-ht      ^>=0.0.17.2

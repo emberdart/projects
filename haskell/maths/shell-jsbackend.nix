@@ -1,9 +1,9 @@
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/master.zip") {};
+with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {};
 # needs mkShell in order to use headers/etc. from deps! how do we do that from nix-shell 
 mkShell rec {
     packages = [
-        pkgsCross.ghcjs.pkgsBuildHost.haskell.compiler.ghc914
-        pkgsCross.ghcjs.pkgsBuildHost.haskell.packages.ghc914.hsc2hs
+        pkgsCross.ghcjs.pkgsBuildHost.haskell.compiler.ghc9142
+        pkgsCross.ghcjs.pkgsBuildHost.haskell.packages.ghc9142.hsc2hs
         cabal-install
         # pkg-config
         # zlib.dev

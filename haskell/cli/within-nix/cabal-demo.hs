@@ -1,8 +1,8 @@
 #!/usr/bin/env nix-shell
-#! nix-shell -I nixpkgs=https://github.com/NixOS/nixpkgs/archive/master.zip -p haskell.compiler.ghc914 cabal-install -i cabal
+#! nix-shell -I nixpkgs=https://github.com/NixOS/nixpkgs/archive/master.zip -p haskell.compiler.ghc9142 cabal-install -i cabal
 {- cabal:
 build-depends: base ^>= 4.22
-             , containers ^>=0.8
+             , containers ^>=0.8.1
              , text >=2.1.2
 -}
 {- project:

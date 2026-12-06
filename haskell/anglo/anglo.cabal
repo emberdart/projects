@@ -21,7 +21,7 @@ library
   build-depends:
     , aeson        ^>=2.3
     , bytestring   ^>=0.12.2
-    , containers   ^>=0.8
+    , containers   ^>=0.8.1
     , MonadRandom  ^>=0.6.1
     , mtl          ^>=2.3.1
 

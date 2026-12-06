@@ -1,9 +1,9 @@
 { nixpkgs ? import <nixpkgs> {},
-  haskell-tools ? import (builtins.fetchTarball "https://github.com/emberdart/haskell-tools/archive/master.tar.gz") {
+  haskell-tools ? import (builtins.fetchTarball "https://github.com/emberdart/haskell-tools/archive/haskell-updates.tar.gz") {
     inherit nixpkgs;
     inherit compiler;
   },
-  compiler ? "ghc914"
+  compiler ? "ghc9142"
 }:
 let
   gitignore = nixpkgs.nix-gitignore.gitignoreSourcePure [ ./.gitignore ];

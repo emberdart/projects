@@ -44,7 +44,7 @@ executable githubpr
     , aeson               ^>=2.3
     , base                ^>=4.22
     , bytestring          ^>=0.12.2
-    , containers          ^>=0.8
+    , containers          ^>=0.8.1
     , github              ^>=0.30
     , lens                ^>=5.3.3
     , serverless-haskell  ^>=0.12.6
@@ -58,7 +58,7 @@ executable emailme
     , amazonka-ses        ^>=2
     , base                ^>=4.22
     , bytestring          ^>=0.12.2
-    , containers          ^>=0.8
+    , containers          ^>=0.8.1
     , lens                ^>=5.3.3
     , serverless-haskell  ^>=0.12.6
     , text                ^>=2.1.2

@@ -176,7 +176,7 @@ executable comonads
   build-depends:
     , base        ^>=4.22
     , comonad     ^>=5.0.9
-    , containers  ^>=0.8
+    , containers  ^>=0.8.1
 
 executable contravariant
   import:        shared-properties-safe
@@ -255,7 +255,7 @@ executable error-collection
   build-depends:
     , base        ^>=4.22
     , bifunctors  ^>=5.6.2
-    , containers  ^>=0.8
+    , containers  ^>=0.8.1
 
 executable eventloop
   import:        shared-properties-unsafe
@@ -399,7 +399,7 @@ executable lenses
   main-is:       lenses.hs
   build-depends:
     , base        ^>=4.22
-    , containers  ^>=0.8
+    , containers  ^>=0.8.1
     , lens        ^>=5.3.3
     -- to avoid conflict with ghc's requirements (todo relib)
     , time        ^>=1.15
@@ -416,7 +416,7 @@ executable lens-field
   main-is:       lens-field.hs
   build-depends:
     , base        ^>=4.22
-    , containers  ^>=0.8
+    , containers  ^>=0.8.1
     , lens        ^>=5.3.3
     -- to avoid conflict with ghc's requirements (todo relib)
     , time        ^>=1.15
@@ -799,7 +799,7 @@ benchmark listStringVsVectorText
     , array       ^>=0.5.8
     , base        ^>=4.22
     , bytestring  ^>=0.12.2
-    , containers  ^>=0.8
+    , containers  ^>=0.8.1
     , criterion   ^>=1.6.4
     , deepseq     ^>=1.5.1
     , text        ^>=2.1.2

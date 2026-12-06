@@ -41,6 +41,6 @@ executable misostuff
   build-depends:
     , aeson       ^>=2.3
     , base        ^>=4.22
-    , containers  ^>=0.8
+    , containers  ^>=0.8.1
     , miso        ^>=1.7.1
     , mtl         ^>=2.3.1

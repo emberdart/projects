@@ -1,4 +1,4 @@
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/master.zip") {
+with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {
     config = {
         allowUnsupportedSystem = true; # static elfutils requires this
     };
@@ -11,6 +11,6 @@ runCommand "static" {
         pkgsStatic.elfutils
         pkgsMusl.gcc # does a pkg-config?
         # pkgsStatic.gcc # does a pkg-config?
-        pkgsMusl.haskell.compiler.ghc914
+        pkgsMusl.haskell.compiler.ghc9142
     ];
 } ""

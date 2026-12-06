@@ -104,4 +104,4 @@ executable unfart
   main-is:       extension/unfart.hs
   build-depends:
     , base        ^>=4.22
-    , containers  ^>=0.8
+    , containers  ^>=0.8.1

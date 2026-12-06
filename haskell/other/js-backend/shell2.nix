@@ -1,9 +1,9 @@
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/master.zip") {};
+with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {};
 runCommand "js-backend" {
     buildInputs = [
         nodejs_20
         closurecompiler
-        (haskell.packages.ghc914.ghcWithPackages (ghc: with ghc; [
+        (haskell.packages.ghc9142.ghcWithPackages (ghc: with ghc; [
             array
             base
             bytestring
@@ -21,7 +21,7 @@ runCommand "js-backend" {
             unix
             ghcjs-base
         ]))
-        (pkgsCross.ghcjs.haskell.packages.ghc914.ghcWithPackages (ghc: with ghc; [
+        (pkgsCross.ghcjs.haskell.packages.ghc9142.ghcWithPackages (ghc: with ghc; [
             array
             base
             bytestring

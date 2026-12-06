@@ -135,5 +135,5 @@ executable pure-demo
 --   main-is:       extension/unfart.hs
 --   build-depends:
 --     , base        ^>=4.22
---     , containers           ^>=0.8
+--     , containers           ^>=0.8.1
 --     , ghcjs-stuff ^>=0.2

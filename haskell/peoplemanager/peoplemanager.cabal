@@ -31,7 +31,7 @@ executable peoplemanager
   default-extensions: UnicodeSyntax
   build-depends:
     , base         ^>=4.22
-    , containers   ^>=0.8
+    , containers   ^>=0.8.1
     , fakedata     ^>=1.0.3
     , MonadRandom  ^>=0.6.1
     , text         ^>=2.1.2

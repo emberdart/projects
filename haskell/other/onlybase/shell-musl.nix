@@ -1,9 +1,9 @@
-# https://hydra.nixos.org/job/nixpkgs/haskell-updates/haskell.compiler.ghc9141.x86_64-linux#tabs-status
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/master.zip") {};
+# https://hydra.nixos.org/job/nixpkgs/haskell-updates/haskell.compiler.ghc9142.x86_64-linux#tabs-status
+with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {};
 # needs mkShell in order to use headers/etc. from deps! how do we do that from nix-shell 
 mkShell rec {
     packages = [
-        pkgsMusl.haskell.compiler.ghc914
+        pkgsMusl.haskell.compiler.ghc9142
         cabal-install
         # pkg-config
         # zlib.dev

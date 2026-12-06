@@ -1,7 +1,7 @@
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/master.zip") {};
+with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {};
 runCommand "yt-sort" {
     buildInputs = [
-        (haskell.packages.ghc914.ghcWithPackages (ghc: with ghc; [
+        (haskell.packages.ghc9142.ghcWithPackages (ghc: with ghc; [
             # apply-refact
             # cabal-fmt
             cabal-install
