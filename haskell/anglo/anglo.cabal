@@ -1,6 +1,6 @@
 cabal-version:      3.14
 name:               anglo
-version:            0.2
+version:            0.3
 homepage:           https://github.com/emberdart/projects#readme
 license:            AGPL-3.0-only
 author:             Ember Dart
@@ -22,8 +22,8 @@ library
     , aeson        ^>=2.3
     , bytestring   ^>=0.12.2
     , containers   ^>=0.8.1
-    , MonadRandom  ^>=0.6.1
-    , mtl          ^>=2.3.1
+    , MonadRandom  ^>=0.6.2.1
+    , mtl          ^>=2.3.2
 
   exposed-modules:
   ghc-options:
@@ -60,13 +60,26 @@ common shared-properties
 
   ghcjs-options:      -dedupe
 
-executable anglo
+executable anglo-naive
   import:        shared-properties
-  main-is:       Main.hs
+  main-is:       naive.hs
   build-depends:
     , aeson       ^>=2.3
     , base        ^>=4.22
     , bytestring  ^>=0.12.2
+    , MonadRandom  ^>=0.6.2.1
+    , mtl          ^>=2.3.2
+    , text        ^>=2.1.2
+
+executable anglo-matrix
+  import:        shared-properties
+  main-is:       matrix.hs
+  build-depends:
+    , aeson       ^>=2.3
+    , base        ^>=4.22
+    , bytestring  ^>=0.12.2
+    , MonadRandom  ^>=0.6.2.1
+    , mtl          ^>=2.3.2
     , text        ^>=2.1.2
 
 test-suite anglo-test
