@@ -74,8 +74,8 @@ genWord wordData = do
         replicateM_ (wordLength - 2) $ do
             modify (second flipType)
             curType <- gets snd
-            nextLetter <- uniform $ getOptions curType (middle wordData)
-            modify (first (<> nextLetter))
+            nextDip <- uniform $ getOptions curType (middle wordData)
+            modify (first (<> nextDip))
         modify (second flipType)
         curType <- gets snd
         lastDip <- uniform $ getOptions curType (end wordData)
