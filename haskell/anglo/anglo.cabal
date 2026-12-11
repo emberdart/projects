@@ -22,7 +22,6 @@ library
     , aeson        ^>=2.3
     , base         ^>=4.22
     , bytestring   ^>=0.12.2
-    , containers   ^>=0.8.1
     , MonadRandom  ^>=0.6.2.1
     , mtl          ^>=2.3.2
     , text        ^>=2.1.2
@@ -74,21 +73,19 @@ executable anglo-naive
     , anglo       ^>=0.3
     , base        ^>=4.22
     , bytestring  ^>=0.12.2
-    , MonadRandom ^>=0.6.2.1
-    , mtl         ^>=2.3.2
-    , text        ^>=2.1.2
 
 executable anglo-matrix
   import:        shared-properties
   main-is:       matrix.hs
   build-depends:
     , aeson       ^>=2.3
+    , anglo       ^>=0.3
     , base        ^>=4.22
     , bytestring  ^>=0.12.2
+    , containers  ^>=0.8.1
     , hmatrix     ^>=0.20.2
-    , MonadRandom ^>=0.6.2.1
-    , mtl         ^>=2.3.2
-    , text        ^>=2.1.2
+    -- , mtl         ^>=2.3.2
+    -- , text        ^>=2.1.2
 
 test-suite anglo-test
   import:             shared-properties

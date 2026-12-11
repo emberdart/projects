@@ -25,8 +25,10 @@ mkShell rec {
         haskell.compiler.ghc9142
         cabal-install
         # krank
+        blas.dev
+        lapack.dev
         zlib.dev
-            ];
+    ];
     shellHook = ''
         cabal update >/dev/null
         set -euo pipefail

@@ -1,1 +1,1 @@
--l -a -rMain.main --restart=anglo.cabal --reload=lang --reverse-errors --no-height-limit --command="cabal new-repl anglo:exe:anglo-naive anglo:lib:anglo"
+-l -a -rMain.main --restart=anglo.cabal --reload=lang --reverse-errors --no-height-limit --command="cabal new-repl anglo:exe:anglo-matrix anglo:lib:anglo"
