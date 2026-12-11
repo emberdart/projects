@@ -20,12 +20,18 @@ library
   default-extensions: UnicodeSyntax
   build-depends:
     , aeson        ^>=2.3
+    , base         ^>=4.22
     , bytestring   ^>=0.12.2
     , containers   ^>=0.8.1
     , MonadRandom  ^>=0.6.2.1
     , mtl          ^>=2.3.2
+    , text        ^>=2.1.2
 
   exposed-modules:
+    Anglo.WordData
+    Anglo.Random
+    Anglo.Naive
+
   ghc-options:
     -O3 -Wall -Werror -Weverything -Wno-unsafe -Wno-safe
     -Wno-missing-import-lists -Wno-missing-export-lists
@@ -65,10 +71,11 @@ executable anglo-naive
   main-is:       naive.hs
   build-depends:
     , aeson       ^>=2.3
+    , anglo       ^>=0.3
     , base        ^>=4.22
     , bytestring  ^>=0.12.2
-    , MonadRandom  ^>=0.6.2.1
-    , mtl          ^>=2.3.2
+    , MonadRandom ^>=0.6.2.1
+    , mtl         ^>=2.3.2
     , text        ^>=2.1.2
 
 executable anglo-matrix
@@ -78,8 +85,9 @@ executable anglo-matrix
     , aeson       ^>=2.3
     , base        ^>=4.22
     , bytestring  ^>=0.12.2
-    , MonadRandom  ^>=0.6.2.1
-    , mtl          ^>=2.3.2
+    , hmatrix     ^>=0.20.2
+    , MonadRandom ^>=0.6.2.1
+    , mtl         ^>=2.3.2
     , text        ^>=2.1.2
 
 test-suite anglo-test
