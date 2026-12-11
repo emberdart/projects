@@ -27,10 +27,10 @@
         ],
         [
             "b", "br", "c", "ck", "ch", "cr", "cs", "ct", "cy",
-            "d", "dr", "f", "fh", "g", "gh", "gth",
+            "d", "dr", "f", "fh", "g", "gh", "gth", "gths",
             "h", "j", "k", "l", "ll", "m", "mm",
             "n", "nn", "p", "ph", "qu", "r",
-            "s", "sc", "sh", "sk", "st", "str", "t", "tch", "tr",
+            "s", "sc", "sh", "sk", "st", "str", "t", "tch", "tr", "try",
             "v", "w", "wh", "x", "y", "z"
         ]
     ],
