@@ -1,5 +1,5 @@
-# https://hydra.nixos.org/job/nixpkgs/haskell-updates/haskell.compiler.ghc9142.x86_64-linux#tabs-status
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {};
+# https://hydra.nixos.org/job/nixpkgs/master/haskell.compiler.ghc9142.x86_64-linux#tabs-status
+with import <nixpkgs> {};
 # needs mkShell in order to use headers/etc. from deps! how do we do that from nix-shell 
 mkShell rec {
     packages = [

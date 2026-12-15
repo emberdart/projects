@@ -1,4 +1,4 @@
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {
+with import <nixpkgs> {
     config = {
         allowUnsupportedSystem = true; # static elfutils requires this
     };

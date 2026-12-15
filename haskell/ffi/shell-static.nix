@@ -1,4 +1,4 @@
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {};
+with import <nixpkgs> {};
 runCommand "ffi" {
     buildInputs = [
         pkgsStatic.gcc

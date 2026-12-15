@@ -1,4 +1,4 @@
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {};
+with import <nixpkgs> {};
 runCommand "yt-sort" {
     buildInputs = [
         (haskell.packages.ghc9142.ghcWithPackages (ghc: with ghc; [

@@ -1,4 +1,4 @@
-with import (builtins.fetchTarball "https://github.com/NixOS/nixpkgs/archive/haskell-updates.zip") {};
+with import <nixpkgs> {};
 runCommand "haskell-cross-linux-aarch64" {
     buildInputs = [
       pkgsCross.aarch64-multiplatform.pkgsHostHost.gmp
