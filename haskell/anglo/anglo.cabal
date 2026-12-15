@@ -76,6 +76,8 @@ executable anglo-naive
 
 executable anglo-matrix
   import:        shared-properties
+  if arch(wasm32)
+    buildable: False
   main-is:       matrix.hs
   build-depends:
     , aeson       ^>=2.3
@@ -83,9 +85,17 @@ executable anglo-matrix
     , base        ^>=4.22
     , bytestring  ^>=0.12.2
     , containers  ^>=0.8.1
-    , hmatrix     ^>=0.20.2
-    -- , mtl         ^>=2.3.2
-    -- , text        ^>=2.1.2
+    -- , hmatrix     ^>=0.20.2 -- fails to build now?
+  -- , mtl         ^>=2.3.2
+  -- , text        ^>=2.1.2
+  if !arch(wasm32)
+    build-depends:
+      , aeson       ^>=2.3
+      , anglo       ^>=0.3
+      , base        ^>=4.22
+      , bytestring  ^>=0.12.2
+      , containers  ^>=0.8.1
+      , hmatrix     ^>=0.20.2
 
 test-suite anglo-test
   import:             shared-properties
